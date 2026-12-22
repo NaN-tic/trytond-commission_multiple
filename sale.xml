@@ -3,7 +3,7 @@
     <data depends="sale">
         <record model="ir.ui.view" id="sale_view_form">
             <field name="model">sale.sale</field>
-            <field name="inherit" ref="commission.sale_view_form"/>
+            <field name="inherit" ref="sale.sale_view_form"/>
             <field name="name">sale_form</field>
         </record>
     </data>
