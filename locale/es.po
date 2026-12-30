@@ -1,0 +1,35 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:account.invoice,agents:"
+msgid "Commission Agents"
+msgstr "Comisionistas"
+
+msgctxt "field:account.invoice-commission.agent,agent:"
+msgid "Agent"
+msgstr "Agente"
+
+msgctxt "field:account.invoice-commission.agent,invoice:"
+msgid "Invoice"
+msgstr "Factura"
+
+msgctxt "field:sale.sale,agents:"
+msgid "Commission Agents"
+msgstr "Comisionistas"
+
+msgctxt "field:sale.sale-commission.agent,agent:"
+msgid "Agent"
+msgstr "Agente"
+
+msgctxt "field:sale.sale-commission.agent,sale:"
+msgid "Sale"
+msgstr "Venta"
+
+msgctxt "model:account.invoice-commission.agent,string:"
+msgid "Account Invoice - Commission Agent"
+msgstr "Factura - Comisionista"
+
+msgctxt "model:sale.sale-commission.agent,string:"
+msgid "Sale - Commission Agent"
+msgstr "Venta - Comisionista"
